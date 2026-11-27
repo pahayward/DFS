@@ -20,12 +20,7 @@ from root of repo do:
   
 Run the curl tests against the running API (from repo root, in a separate shell):
 
-  ``DFSTesta\CitySearchTests.bat http://localhost:8080 ``
-
-  OR for API running from visual studio: 
-
   ``DFSTesta\CitySearchTests.bat http://localhost:5147``
-
 
 ## Docker instructions :- 
 
