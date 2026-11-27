@@ -1,0 +1,6 @@
+@DFS_HostAddress = http://localhost:5147
+
+GET {{DFS_HostAddress}}/getcitydata/
+Accept: application/json
+
+###
