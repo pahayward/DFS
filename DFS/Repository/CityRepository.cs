@@ -31,7 +31,7 @@ namespace DFS.Repository
 
         private static readonly Regex WordPattern = new Regex(@"[A-Za-z0-9]+", RegexOptions.Compiled);
 
-        // Get city data based on matching all the search terms; case insensitive, partial matches allowed
+        // Get city data based on matching all the search terms; case insensitive, whole word matches allowed
         public IEnumerable<CityData> GetCityData(string searchTerm)
         {
             // Split the search terms 
